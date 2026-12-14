@@ -1,0 +1,65 @@
+
+.detail {
+    display: flex;
+    padding: 40px 0;
+    gap: 60px;
+}
+
+.right-block {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.detail-block {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.detail-block h2 {
+    font-size: 40px;
+}
+
+.detail-block h4 {
+    font-size: 30px;
+}
+
+.detail-btn {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.counter {
+    border: 1px solid white;
+    padding: 10px 20px;
+    display: flex;
+    gap: 30px;
+    border-radius: 20px;
+}
+
+.counter button {
+    background: none;
+    color: white;
+    border: none;
+}
+
+.detail-btn>button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #E31E24;
+    color: white;
+}
+
+.detail img {
+    width: 50%;
+}
+
+@media (max-width:500px) {
+    .detail {
+        flex-direction: column;
+        padding: 20px;
+    }
+}
