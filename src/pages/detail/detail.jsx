@@ -5,11 +5,16 @@ import { product } from '../../data'
 import Card from '../../components/card/card'
 
 
-function DetailPage() {
+function DetailPage({ add }) {
     
     const { id } = useParams()
     const [count,setCount] = useState(1)
     const finedProduct = product.find(item => item.id == id)
+
+    function addCard() {
+        add(finedProduct, count)
+        alert('Товар добавлен в карзину')
+    }
 
     return(
         <div>
@@ -22,7 +27,7 @@ function DetailPage() {
                 <h4>{finedProduct.price} </h4>
             </div>
             <div className='detail-btn'>
-                <button>Заказать</button>
+                <button onClick={() => addCard()}>Заказать</button>
                 <div className='counter'>
                     <button onClick={() => setCount(count + 1)}>+</button>
                     <span>{count}</span>
