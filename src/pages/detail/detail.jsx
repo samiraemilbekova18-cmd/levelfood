@@ -8,8 +8,9 @@ import Card from '../../components/card/card'
 function DetailPage({ add }) {
     
     const { id } = useParams()
+    const number = Number(id)
     const [count,setCount] = useState(1)
-    const finedProduct = product.find(item => item.id == id)
+    const finedProduct = product.find(item => item.id === number)
 
     function addCard() {
         add(finedProduct, count)
